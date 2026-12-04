@@ -10,11 +10,6 @@ reviewKinds:
 commands:
   enabled: true
 
-# GLM Swarm uses the bot's separate fixed OpenRouter lane.
-lanes:
-  - provider: anthropic
-    model: claude-opus-4-8
-
 limits:
   maxJobsPerDelivery: 5
 
