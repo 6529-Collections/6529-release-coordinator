@@ -1,5 +1,16 @@
 # Progress and next steps
 
+## December 5 — 6529bot follows the central default lane (PR #431)
+
+`.github/6529bot.yml` no longer names a `lanes` key, so the ordinary bot
+reviews run on 6529bot's central default lane: `anthropic:claude-opus-5-5` at
+medium effort since 6529reviewbot PR #444 and its December 4 deployment. The
+workflow policy check now refuses a `lanes` key instead of requiring the Opus
+4.8 lane; every other review-set assertion is unchanged, including the fixed
+GLM Swarm lane and the five-job limit. Only review configuration, its check and
+this guide changed. No Coordinator code, journal, release request, deployment
+or automation changed.
+
 ## October 11 — safe additive browser-pack locations (local)
 
 The Coordinator now accepts paired browser-pack additions at verified safe

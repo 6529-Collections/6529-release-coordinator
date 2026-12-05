@@ -124,8 +124,9 @@ see [progress](./progress.md) for delivery and live activation evidence.
 | 6529bot follow-up | Not needed yet | Reviews fixes and earlier comments |
 | CodeRabbit | Review, including drafts | Incremental review, with no automatic pause after a commit count |
 
-[`.github/6529bot.yml`](../.github/6529bot.yml) keeps one Anthropic lane for the
-ordinary reviews. GLM Swarm uses the bot's fixed OpenRouter lane. Opening a PR
+[`.github/6529bot.yml`](../.github/6529bot.yml) leaves out `lanes`, so the ordinary
+reviews run on 6529bot's one central default lane and follow it when it changes.
+GLM Swarm uses the bot's fixed OpenRouter lane. Opening a PR
 creates four bot jobs; pushing creates five, including follow-up. The per-delivery
 limit is five. Central permission, provider availability and enforced spending
 caps remain authoritative; this configuration cannot raise them. Public requests
