@@ -2,15 +2,17 @@
 
 ## December 5 — lockfile audit cleared
 
-The PR gate's `npm audit --audit-level=low` began failing every PR on five
-published advisories in locked packages: `cross-spawn` 7.0.6 (critical),
-`fast-uri` 3.1.8 and `minimatch` 10.2.6. `npm audit fix` moved
+The PR gate's `npm audit --audit-level=low` began failing every PR on published
+advisories in three locked packages: `cross-spawn` 7.0.6 (critical), `fast-uri`
+3.1.8 and `minimatch` 10.2.6; npm counted five vulnerable packages, adding the
+two ESLint packages that depend on `minimatch`. `npm audit fix` moved
 `cross-spawn` to 7.1.2 and `fast-uri` to 3.1.9 within their ranges. `minimatch`
 came through ESLint, so the exact `eslint` pin moved from 10.10.0 to 10.16.0,
 which uses `minimatch` 11.0.10. The audit now finds no vulnerability. Lint
-needed no change under ESLint 10.16.0, and the `fast-uri` boundary tests pass.
-Only `package.json` and the lockfile changed: no Coordinator code, journal,
-release request, deployment or automation.
+needed no change under ESLint 10.16.0, which lints the same 176 files as 10.10.0,
+and the `fast-uri` boundary tests pass. Only `package.json`, the lockfile and
+this record changed: no Coordinator code, journal, release request, deployment
+or automation.
 
 ## October 11 — safe additive browser-pack locations (local)
 
