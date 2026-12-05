@@ -2,13 +2,17 @@
 
 ## December 5 — 6529bot follows the central default lane (PR #431)
 
-`.github/6529bot.yml` no longer names a `lanes` key, so the ordinary bot
-reviews run on 6529bot's central default lane: `anthropic:claude-opus-5-5` at
-medium effort since 6529reviewbot PR #444 and its December 4 deployment. The
-workflow policy check now refuses a `lanes` key instead of requiring the Opus
-4.8 lane; every other review-set assertion is unchanged, including the fixed
-GLM Swarm lane and the five-job limit. Only review configuration, its check and
-this guide changed. No Coordinator code, journal, release request, deployment
+`.github/6529bot.yml` no longer names a `lanes` key. 6529bot reads the base
+branch's configuration, so the omission governs reviews once this change is on
+`main`; from then the ordinary bot reviews follow 6529bot's central default
+lane, `anthropic:claude-opus-5-5` at medium effort since 6529reviewbot PR #444
+and its December 4 deployment. Until then the base branch's Opus 4.8 pin is not
+allowed centrally, so those reviews already fall back to that lane. The workflow
+policy check now refuses a `lanes` key instead of requiring the Opus 4.8 lane;
+every other review-set assertion is unchanged, including that `glm-swarm` is a
+review kind (6529bot runs it on its own fixed lane, which this check does not
+assert) and the five-job limit. Only review configuration, its check and the
+documentation changed. No Coordinator code, journal, release request, deployment
 or automation changed.
 
 ## December 5 — lockfile audit cleared
