@@ -384,9 +384,11 @@ export function validateReviewConfiguration(sources) {
     "Run the full review set on opening and every push, plus follow-up"
   );
   assert.deepEqual(bot.commands, { enabled: true });
-  assert.deepEqual(bot.lanes, [
-    { provider: "anthropic", model: "claude-opus-4-8" }
-  ]);
+  assert.equal(
+    Object.hasOwn(bot, "lanes"),
+    false,
+    "Leave out lanes so ordinary reviews follow 6529bot's central default lane"
+  );
   assert.deepEqual(bot.limits, { maxJobsPerDelivery: 5 });
   assert.deepEqual(bot.admission, {
     publicRepoMode: "trusted",

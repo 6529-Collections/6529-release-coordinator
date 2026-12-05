@@ -407,6 +407,13 @@ for (const [name, file, edit] of [
     }
   ],
   [
+    "review pins its own lane",
+    ".github/6529bot.yml",
+    (c) => {
+      c.lanes = [{ provider: "anthropic", model: "claude-opus-5-5" }];
+    }
+  ],
+  [
     "review fanout exceeds job budget",
     ".github/6529bot.yml",
     (c) => {
