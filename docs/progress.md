@@ -1,5 +1,12 @@
 # Progress and next steps
 
+## December 18 - ESLint dependency refresh
+
+The development lockfile now selects `minimatch` 11.0.18 and
+`@isaacs/nonrecursive-glob-match` 1.1.9 within ESLint's supported ranges.
+The change leaves the release-request CLI, inbox processing and workflows
+unchanged.
+
 ## December 5 — 6529bot follows the central default lane (PR #431)
 
 `.github/6529bot.yml` no longer names a `lanes` key. 6529bot reads the base
