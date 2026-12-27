@@ -204,7 +204,7 @@ behavior changes. Keep the source scanner enabled; do not exclude whole tests or
 rules to hide a specific alert. The three reviewed September 11 findings and
 their verification are recorded in [progress](./progress.md#snyk-code-triage-september-11).
 
-Sources: [6529bot configuration](https://github.com/6529-Collections/6529reviewbot/blob/main/docs/repository-config.md),
+Sources: [6529bot configuration](https://github.com/6529-Collections/6529-reviewbot/blob/main/docs/repository-config.md),
 [CodeRabbit configuration](https://docs.coderabbit.ai/reference/configuration),
 [CodeQL workflows](https://docs.github.com/en/code-security/reference/code-scanning/workflow-configuration-options),
 [Snyk PR checks](https://docs.snyk.io/scan-with-snyk/pull-requests/pull-request-checks/configure-pull-request-checks),
